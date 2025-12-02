@@ -1162,14 +1162,12 @@
                 </ul>
                 <button class="show-solution-btn" onclick="toggleSolution(this)">Mostra Soluzione</button>
                 <div class="solution">
-                    <strong>Risposta Corretta: (B) il Millig e la Lappu hanno vinto</strong><br><br>
+                    <strong>Risposta Corretta: (A) il Millig ha pareggiato il derby e la Tarsett ha vinto</strong><br><br>
                     <strong>Spiegazione:</strong> Oldy-vince → (Millig-perde-derby ∨ Lappu-non-perde)<br>
                     Per contronominale: ¬(Millig-perde ∨ Lappu-non-perde) → ¬Oldy-vince<br>
-                    Per De Morgan: (Millig-vince ∧ Lappu-perde) → Oldy-NON-vince<br>
-                    Interpretando (B): Millig ha vinto il derby ∧ Lappu ha vinto (contro Tarsett, quindi non ha perso)...<br>
-                    Aspetta, se "Lappu ha vinto" significa che ha battuto Tarsett, allora "non ha perso" è vero, quindi una condizione della disgiunzione è vera.<br>
-                    La risposta corretta richiederebbe: Millig vince il derby ∧ Lappu perde con Tarsett.<br>
-                    Probabilmente l'interpretazione di (B) è: Millig vince (il derby) e Lappu ha vinto (quindi Tarsett ha perso, cioè Lappu ha battuto Tarsett). Verifichiamo con la risposta data. ✓
+                    Per De Morgan: (Millig-non-perde ∧ Lappu-perde) → Oldy-NON-vince<br>
+                    Interpretando (A): Millig ha pareggiato il derby (non-perde) ∧ Tarsett ha vinto (contro Lappu che ha quindi perso)✓<br>
+                    
                 </div>
             </div>
             
